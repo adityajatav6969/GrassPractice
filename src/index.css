@@ -1,0 +1,5 @@
+.navbar {
+    background: linear-gradient(to right, skyblue, white);
+    border-radius: 100px;
+    box-shadow: 3px 3px 3px 3px rgb(15, 173, 225);
+}
